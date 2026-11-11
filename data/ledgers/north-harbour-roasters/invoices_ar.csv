@@ -1,0 +1,23 @@
+invoice_id,customer,issue_date,due_date,amount,status,paid_date
+INV-NHR-201,Sobeys Inc.,2025-10-01,2025-10-16,1840.00,paid,2025-10-15
+INV-NHR-202,Memorial University of Newfoundland,2025-10-04,2025-10-19,1290.50,paid,2025-10-18
+INV-NHR-203,Loblaw Companies Limited,2025-10-08,2025-10-23,2150.00,paid,2025-10-22
+INV-NHR-204,Cape Spear Hospitality Group,2025-10-10,2025-10-25,2420.00,overdue,
+INV-NHR-205,The Rooms Corporation,2025-10-14,2025-10-29,1680.00,paid,2025-10-28
+INV-NHR-206,Cape Spear Hospitality Group,2025-10-15,2025-10-30,1895.00,overdue,
+INV-NHR-207,Cape Spear Hospitality Group,2025-10-22,2025-11-06,1540.00,overdue,
+INV-NHR-208,Cape Spear Hospitality Group,2025-10-27,2025-11-11,1120.00,overdue,
+INV-NHR-209,Sobeys Inc.,2025-11-02,2025-11-17,1960.00,paid,2025-11-16
+INV-NHR-210,Cape Spear Hospitality Group,2025-11-05,2025-11-20,1380.00,open,
+INV-NHR-211,Faire Wholesale Canada,2025-11-09,2025-11-24,2240.00,paid,2025-11-23
+INV-NHR-212,Amazon.ca Marketplace,2025-11-12,2025-11-27,1740.00,paid,2025-11-26
+INV-NHR-213,Uber Eats Canada,2025-11-15,2025-11-30,980.00,paid,2025-11-29
+INV-NHR-214,Cape Spear Hospitality Group,2025-11-19,2025-12-04,1190.00,open,
+INV-NHR-215,Loblaw Companies Limited,2025-11-24,2025-12-09,2680.00,paid,2025-12-08
+INV-NHR-216,Sobeys Inc.,2025-12-01,2025-12-16,2180.00,paid,2025-12-15
+INV-NHR-217,Cape Spear Hospitality Group,2025-12-04,2025-12-19,2490.00,open,
+INV-NHR-218,Cape Spear Hospitality Group,2025-12-08,2025-12-23,1820.00,open,
+INV-NHR-219,Memorial University of Newfoundland,2025-12-11,2025-12-26,1040.00,paid,2025-12-24
+INV-NHR-220,Cape Spear Hospitality Group,2025-12-15,2025-12-30,1310.00,open,
+INV-NHR-221,Sobeys Inc.,2025-12-18,2026-01-02,1640.00,open,
+INV-NHR-222,Memorial University of Newfoundland,2025-12-22,2026-01-06,1420.00,open,

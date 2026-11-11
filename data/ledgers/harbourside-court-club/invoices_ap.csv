@@ -1,0 +1,27 @@
+bill_id,vendor,bill_date,due_date,subtotal,tax_amount,total,tax_code,category,receipt_attached,memo
+BILL-HCC-101,Cabot Janitorial & Facilities Inc.,2025-10-01,2025-10-01,5800.00,870.00,6670.00,NL_HST_15,Rent,true,October 4-court facility lease
+BILL-HCC-102,Newfoundland Power Inc.,2025-10-08,2025-10-28,1320.00,198.00,1518.00,NL_HST_15,Utilities,true,LED court lighting and HVAC
+BILL-HCC-103,Atlantic Court Surfaces Ltd.,2025-10-12,2025-10-27,850.00,127.50,977.50,NL_HST_15,Maintenance,true,Routine acrylic court cleaning
+BILL-HCC-104,Shopify Inc.,2025-10-15,2025-10-15,495.00,64.35,559.35,ON_HST_13,Software,true,Online booking and membership portal
+BILL-HCC-105,Uline Canada Corporation,2025-10-18,2025-11-02,1420.00,213.00,1633.00,NL_HST_15,COGS,true,Pro-shop storage bins and grip cartons
+BILL-HCC-106,Cabot Janitorial & Facilities Inc.,2025-10-24,2025-11-08,680.00,102.00,782.00,NL_HST_15,Maintenance,true,Locker room and court floor service
+BILL-HCC-107,Intact Insurance,2025-10-28,2025-11-12,950.00,0.00,950.00,EXEMPT_0,Insurance,true,Commercial liability policy installment
+BILL-HCC-108,City of St. John's,2025-10-30,2025-11-14,110.00,0.00,110.00,EXEMPT_0,Office,false,Facility water and municipal recreation fee
+BILL-HCC-201,Cabot Janitorial & Facilities Inc.,2025-11-01,2025-11-01,5800.00,870.00,6670.00,NL_HST_15,Rent,true,November 4-court facility lease
+BILL-HCC-202,Newfoundland Power Inc.,2025-11-08,2025-11-28,1480.00,222.00,1702.00,NL_HST_15,Utilities,true,November heating and court lighting
+BILL-HCC-203,Atlantic Court Surfaces Ltd.,2025-11-14,2025-11-29,920.00,138.00,1058.00,NL_HST_15,Maintenance,true,Net tensioning and baseline touch-up
+BILL-HCC-204,Shopify Inc.,2025-11-15,2025-11-15,495.00,64.35,559.35,ON_HST_13,Software,true,Online booking and membership portal
+BILL-HCC-205,Canadian Tire Corporation,2025-11-19,2025-12-04,1590.00,238.50,1828.50,NL_HST_15,COGS,true,"Pro-shop paddles, balls, and court gear"
+BILL-HCC-206,WorkplaceNL,2025-11-24,2025-12-09,680.00,0.00,680.00,EXEMPT_0,Statutory,true,Q4 employer assessment installment
+BILL-HCC-207,Intact Insurance,2025-11-28,2025-12-13,950.00,0.00,950.00,EXEMPT_0,Insurance,true,Commercial liability policy installment
+BILL-HCC-301,Cabot Janitorial & Facilities Inc.,2025-12-01,2025-12-01,5800.00,870.00,6670.00,NL_HST_15,Rent,true,December 4-court facility lease
+BILL-HCC-302,Newfoundland Power Inc.,2025-12-08,2025-12-28,1510.00,226.50,1736.50,NL_HST_15,Utilities,true,December heating and court lighting
+BILL-HCC-303,Atlantic Court Surfaces Ltd.,2025-12-05,2025-12-20,1400.00,210.00,1610.00,NL_HST_15,Maintenance,true,Court #2 & #3 acrylic resurfacing deposit
+BILL-HCC-304,Atlantic Court Surfaces Ltd.,2025-12-07,2025-12-22,1400.00,210.00,1610.00,NL_HST_15,Maintenance,true,Court #2 & #3 acrylic resurfacing deposit
+BILL-HCC-305,Shopify Inc.,2025-12-15,2025-12-15,520.00,67.60,587.60,ON_HST_13,Software,true,December booking and league addon
+BILL-HCC-306,Canadian Tire Corporation,2025-12-16,2025-12-31,1750.00,262.50,2012.50,NL_HST_15,COGS,true,Winter tournament pro-shop equipment
+BILL-HCC-307,Cabot Janitorial & Facilities Inc.,2025-12-18,2026-01-02,680.00,102.00,782.00,NL_HST_15,Maintenance,false,Deep sanitation prior to Winter Classic
+BILL-HCC-308,Atlantic Court Surfaces Ltd.,2025-12-19,2026-01-03,820.00,82.00,902.00,NL_HST_15,Marketing,true,League finalist signage and court banners
+BILL-HCC-309,Intact Insurance,2025-12-22,2026-01-06,950.00,0.00,950.00,EXEMPT_0,Insurance,true,Commercial liability policy installment
+BILL-HCC-310,Atlantic Court Surfaces Ltd.,2025-12-23,2026-01-07,2000.00,0.00,2000.00,EXEMPT_0,Uncategorized,false,Event AV contractor flat fee
+BILL-HCC-311,Bell Aliant,2025-12-26,2026-01-10,240.00,36.00,276.00,NL_HST_15,Utilities,true,Clubhouse fibre and desk phone

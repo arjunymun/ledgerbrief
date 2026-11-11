@@ -1,0 +1,17 @@
+invoice_id,customer,issue_date,due_date,amount,status,paid_date
+INV-AMS-101,St. John's Port Authority,2025-10-03,2025-10-18,4850.00,paid,2025-10-17
+INV-AMS-102,Grand Banks Marine Charter Co.,2025-10-06,2025-10-21,3290.00,overdue,
+INV-AMS-103,Memorial University of Newfoundland,2025-10-11,2025-10-26,2140.00,paid,2025-10-24
+INV-AMS-104,Newfoundland and Labrador Hydro,2025-10-16,2025-10-31,1980.00,paid,2025-10-30
+INV-AMS-105,Grand Banks Marine Charter Co.,2025-10-23,2025-11-07,2460.00,overdue,
+INV-AMS-106,St. John's Port Authority,2025-11-04,2025-11-19,5120.00,paid,2025-11-18
+INV-AMS-107,College of the North Atlantic,2025-11-08,2025-11-23,1340.00,paid,2025-11-21
+INV-AMS-108,Grand Banks Marine Charter Co.,2025-11-12,2025-11-27,1780.00,open,
+INV-AMS-109,Government of Newfoundland and Labrador,2025-11-18,2025-12-03,1620.00,paid,2025-12-02
+INV-AMS-110,St. John's Port Authority,2025-12-02,2025-12-17,5490.00,paid,2025-12-16
+INV-AMS-111,Memorial University of Newfoundland,2025-12-05,2025-12-20,2290.00,paid,2025-12-19
+INV-AMS-112,Newfoundland and Labrador Hydro,2025-12-09,2025-12-24,1840.00,paid,2025-12-23
+INV-AMS-113,Grand Banks Marine Charter Co.,2025-12-13,2025-12-28,2150.00,open,
+INV-AMS-114,Grand Banks Marine Charter Co.,2025-12-16,2025-12-31,1960.00,open,
+INV-AMS-115,City of St. John's,2025-12-19,2026-01-03,2640.00,open,
+INV-AMS-116,St. John's Port Authority,2025-12-22,2026-01-06,1720.00,open,

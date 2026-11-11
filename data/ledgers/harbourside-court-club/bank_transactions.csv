@@ -1,0 +1,37 @@
+date,description,amount,balance,memo,category
+2025-10-01,CABOT JANITORIAL & FACILITIES,-6670.00,21730.00,October 4-court lease incl HST,Rent
+2025-10-08,STRIPE TRANSFER PO_HCC_1006,2552.04,24282.04,Court bookings and membership payout po_hcc_1006,Stripe Settlement
+2025-10-15,STRIPE TRANSFER PO_HCC_1013,2794.38,27076.42,Court bookings and membership payout po_hcc_1013,Stripe Settlement
+2025-10-16,EFT DEPOSIT MEMORIAL UNIVERSITY OF NEWFOUNDLAND,1800.00,28876.42,Corporate league invoice INV-HCC-101,League AR
+2025-10-16,PAYROLL BI-WEEKLY COACHES,-4120.00,24756.42,Front desk and clinic coaching,Payroll
+2025-10-23,STRIPE TRANSFER PO_HCC_1020,2620.61,27377.03,Court bookings and membership payout po_hcc_1020,Stripe Settlement
+2025-10-28,NEWFOUNDLAND POWER PAD,-1518.00,25859.03,BILL-HCC-102 court utilities,Utilities
+2025-10-29,STRIPE TRANSFER PO_HCC_1027,2938.88,28797.91,Court bookings and membership payout po_hcc_1027,Stripe Settlement
+2025-10-29,EFT DEPOSIT COLLEGE OF THE NORTH ATLANTIC,1200.00,29997.91,Corporate league invoice INV-HCC-103,League AR
+2025-11-01,CABOT JANITORIAL & FACILITIES,-6670.00,23327.91,November 4-court lease incl HST,Rent
+2025-11-05,STRIPE TRANSFER PO_HCC_1103,3083.39,26411.30,Court bookings and membership payout po_hcc_1103,Stripe Settlement
+2025-11-13,STRIPE TRANSFER PO_HCC_1110,3267.37,29678.67,Court bookings and membership payout po_hcc_1110,Stripe Settlement
+2025-11-14,PAYROLL BI-WEEKLY COACHES,-4280.00,25398.67,Front desk and clinic coaching,Payroll
+2025-11-17,EFT DEPOSIT EVENTBRITE CANADA,960.00,26358.67,Corporate league invoice INV-HCC-105,League AR
+2025-11-19,STRIPE TRANSFER PO_HCC_1117,3016.75,29375.42,Court bookings and membership payout po_hcc_1117,Stripe Settlement
+2025-11-19,WALLET CREDIT REFUND BATCH,-195.00,29180.42,Member raincheck wallet credit refund,Refunds
+2025-11-20,EFT DEPOSIT MEMORIAL UNIVERSITY OF NEWFOUNDLAND,1800.00,30980.42,Corporate league invoice INV-HCC-106,League AR
+2025-11-26,STRIPE TRANSFER PO_HCC_1124,3378.24,34358.66,Court bookings and membership payout po_hcc_1124,Stripe Settlement
+2025-11-28,EFT DEPOSIT THE ROOMS CORPORATION,1200.00,35558.66,Corporate league invoice INV-HCC-108,League AR
+2025-11-28,NEWFOUNDLAND POWER PAD,-1702.00,33856.66,BILL-HCC-202 court utilities,Utilities
+2025-12-01,CABOT JANITORIAL & FACILITIES,-6670.00,27186.66,December 4-court lease incl HST,Rent
+2025-12-03,STRIPE TRANSFER PO_HCC_1201,3556.78,30743.44,Court bookings and membership payout po_hcc_1201,Stripe Settlement
+2025-12-04,EFT DEPOSIT ST. JOHN'S PORT AUTHORITY,740.00,31483.44,Corporate league invoice INV-HCC-109,League AR
+2025-12-10,STRIPE TRANSFER PO_HCC_1205,2842.72,34326.16,Court bookings and membership payout po_hcc_1205,Stripe Settlement
+2025-12-11,UNKNOWN INTERAC DEPOSIT #4482,640.00,34966.16,Unexplained credit without member reference,Unexplained
+2025-12-12,STRIPE TRANSFER PO_HCC_1210,3682.60,38648.76,Court bookings and membership payout po_hcc_1210,Stripe Settlement
+2025-12-12,PAYROLL BI-WEEKLY COACHES,-4490.00,34158.76,Winter clinic and desk payroll,Payroll
+2025-12-16,EFT DEPOSIT MEMORIAL UNIVERSITY OF NEWFOUNDLAND,1850.00,36008.76,Corporate league invoice INV-HCC-111,League AR
+2025-12-17,STRIPE TRANSFER PO_HCC_1215,3981.92,39990.68,Court bookings and membership payout po_hcc_1215,Stripe Settlement
+2025-12-18,BANK OF MONTREAL ACCOUNT FEE,-48.00,39942.68,Monthly banking plan fee,Bank Fees
+2025-12-22,STRIPE TRANSFER PO_HCC_1218,3431.99,43374.67,Court bookings and membership payout po_hcc_1218,Stripe Settlement
+2025-12-23,EFT DEPOSIT COLLEGE OF THE NORTH ATLANTIC,1150.00,44524.67,Corporate league invoice INV-HCC-113,League AR
+2025-12-25,STRIPE TRANSFER PO_HCC_1222,3790.00,48314.67,Court bookings and membership payout po_hcc_1222,Stripe Settlement
+2025-12-26,STRIPE TRANSFER PO_HCC_1224,2765.75,51080.42,Court bookings and membership payout po_hcc_1224,Stripe Settlement
+2025-12-26,PAYROLL BI-WEEKLY COACHES,-4620.00,46460.42,Holiday open-play staffing,Payroll
+2025-12-29,CANADA REVENUE AGENCY HST,-1840.00,44620.42,Q4 NL HST remittance,Tax Remittance
